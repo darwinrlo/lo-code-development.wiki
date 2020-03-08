@@ -14,3 +14,4 @@
 * [Zapier](https://zapier.com/home)
 * [Anvil](https://anvil.works/)
 * [Light Table](http://lighttable.com/)
+* [Anima](https://www.animaapp.com/)
