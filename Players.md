@@ -7,3 +7,9 @@
 * [Mendix](https://www.mendix.com/)
 * [Appian](https://www.appian.com/)
 * [Quick Base](https://www.quickbase.com/)
+* [Webflow](https://webflow.com/)
+* [Airtable](https://airtable.com/)
+* Coda
+* Excel macros
+* [Zapier](https://zapier.com/home)
+* [Anvil](https://anvil.works/)
