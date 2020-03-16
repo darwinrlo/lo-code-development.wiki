@@ -38,5 +38,5 @@
 * [WaveMaker](https://www.wavemaker.com/)
 * [Apache Isis](https://isis.apache.org/)
 * [Progress](https://www.progress.com/)
-
+* [Glide](https://www.glideapps.com/)
 * [Rational Application Developer for WebSphere](https://www.ibm.com/developerworks/downloads/r/rad/index.html)
