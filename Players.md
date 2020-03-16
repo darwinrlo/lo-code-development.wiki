@@ -22,4 +22,4 @@
 * [InVision](https://www.invisionapp.com/)
 * [Makerpad](https://www.makerpad.co/)
 * [Adalo](https://www.adalo.com/)
-* [Memberstack](https://www.memberstack.io/)
+* [MemberStack](https://www.memberstack.io/)
