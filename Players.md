@@ -15,7 +15,6 @@
 * [Anvil](https://anvil.works/)
 * [Light Table](http://lighttable.com/)
 * [Anima](https://www.animaapp.com/)
-* [Parse](https://parseplatform.org/)
 * [Unity](https://unity.com/)
 * [Treeline](https://treeline.io/)
 * [Marvel](https://marvelapp.com/)
@@ -26,3 +25,12 @@
 * [Typeform](https://www.typeform.com/)
 * Also add tools for building games.
 * A bunch of app makers here: https://www.g2.com/categories/low-code-development-platforms
+
+* [Parse](https://parseplatform.org/)
+* [Firebase](https://firebase.google.com/)
+
+* [Apache Cordova](https://cordova.apache.org/)
+* [React Native](https://reactnative.dev/)
+* [Xamarin](https://dotnet.microsoft.com/apps/xamarin)
+* [Appcelerator](https://www.appcelerator.com)
+* [Unity](https://unity.com/)
