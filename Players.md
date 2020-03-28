@@ -42,3 +42,6 @@
 * [Progress](https://www.progress.com/)
 * [Glide](https://www.glideapps.com/)
 * [Rational Application Developer for WebSphere](https://www.ibm.com/developerworks/downloads/r/rad/index.html)
+
+* [Polymer](http://polymersearch.com/)
+  * Polymer's AI automatically creates a smart interface from your raw spreadsheet data.
