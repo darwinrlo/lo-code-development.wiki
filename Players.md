@@ -1,4 +1,5 @@
 * [Instabase](https://about.instabase.com/)
+* [Prisma](https://www.prisma.io/blog/prisma-2-beta-b7bcl0gd8d8e)
 * [Visly](https://visly.app/)
 * [MIT App Inventor](https://appinventor.mit.edu/)
 * [Elementor](https://elementor.com/)
