@@ -1,5 +1,6 @@
 Build Your Own Productivity App
-* [https://www.amazingmarvin.com/](https://www.amazingmarvin.com/)
+* [Marvin](https://www.amazingmarvin.com/)
+* [Org mode for Emacs](https://orgmode.org/)
 
 * [Kintone](https://www.kintone.com/)
 * [Ask HN: What are your favorite low-coding apps / tools as a developer?](https://news.ycombinator.com/item?id=22786853) (Goldmine!)
