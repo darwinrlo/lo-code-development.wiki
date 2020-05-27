@@ -2,6 +2,7 @@ Build Your Own Productivity App
 * [Marvin](https://www.amazingmarvin.com/)
 * [Org mode for Emacs](https://orgmode.org/)
 
+* [Supabase](https://supabase.io/)
 * [sheet2api](https://sheet2api.com/)
   * [Indiehackers](https://www.indiehackers.com/product/sheet2api/first-paying-customer--M80inmsjOK0-eZiozVq)
 * [Kintone](https://www.kintone.com/)
