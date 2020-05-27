@@ -2,6 +2,8 @@ Build Your Own Productivity App
 * [Marvin](https://www.amazingmarvin.com/)
 * [Org mode for Emacs](https://orgmode.org/)
 
+* [Gatsby](https://www.gatsbyjs.org/)
+  * [Forbes](https://www.forbes.com/sites/davidjeans/2020/05/27/gatsby-website-building-startup-backed-by-index-ventures-raises-28-million/#1d50540b7f3e)
 * [Supabase](https://supabase.io/)
 * [sheet2api](https://sheet2api.com/)
   * [Indiehackers](https://www.indiehackers.com/product/sheet2api/first-paying-customer--M80inmsjOK0-eZiozVq)
