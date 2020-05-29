@@ -1,0 +1,1 @@
+[STOKE - a stochastic superoptimizer and program synthesizer](http://stoke.stanford.edu/)
