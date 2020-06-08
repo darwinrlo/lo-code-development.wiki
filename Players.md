@@ -3,6 +3,8 @@ Build Your Own Productivity App
 * [Org mode for Emacs](https://orgmode.org/)
 
 General
+* [Notion](https://www.notion.so/)
+* [Draftbit](https://www.draftbit.com/)
 * [Gatsby](https://www.gatsbyjs.org/)
   * [Forbes](https://www.forbes.com/sites/davidjeans/2020/05/27/gatsby-website-building-startup-backed-by-index-ventures-raises-28-million/#1d50540b7f3e)
 * [Supabase](https://supabase.io/)
