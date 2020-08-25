@@ -3,6 +3,7 @@ Build Your Own Productivity App
 * [Org mode for Emacs](https://orgmode.org/)
 
 General
+* [Framer](https://www.framer.com/)
 * [Notion](https://www.notion.so/)
 * [Draftbit](https://www.draftbit.com/)
 * [Gatsby](https://www.gatsbyjs.org/)
