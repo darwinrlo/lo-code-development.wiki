@@ -6,6 +6,7 @@ CMS
 * [Contentful](https://www.contentful.com/)
 
 General
+* [LiveCode](https://livecode.com/)
 * [Retool: Build internal tools, remarkably fast](https://retool.com/)
 * [Framer](https://www.framer.com/)
 * [Notion](https://www.notion.so/)
