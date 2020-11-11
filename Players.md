@@ -6,6 +6,8 @@ CMS
 * [Contentful](https://www.contentful.com/)
 
 General
+* [Bubble](https://bubble.io/)
+* [Adalo](https://www.adalo.com/)
 * [LiveCode](https://livecode.com/)
 * [Retool: Build internal tools, remarkably fast](https://retool.com/)
 * [Framer](https://www.framer.com/)
@@ -44,7 +46,6 @@ General
 * [Marvel](https://marvelapp.com/)
 * [InVision](https://www.invisionapp.com/)
 * [Makerpad](https://www.makerpad.co/)
-* [Adalo](https://www.adalo.com/)
 * [MemberStack](https://www.memberstack.io/)
 * [Typeform](https://www.typeform.com/)
 * Also add tools for building games.
